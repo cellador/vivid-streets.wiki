@@ -10,7 +10,7 @@ We are using a NoSQL database called mongoDB, the software is free and compatibl
 
 ### The Backend
 
-We are using flask (a Python library) as a backend which allows us to program a REST API which allows us to create, read, update and delete functions to manage our database. 
+We are using flask (a Python library) as a backend which allows us to program an API which allows us to create, read, update and delete functions to manage our database. 
 
 ### The Frontend
 
